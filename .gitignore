@@ -30,3 +30,4 @@ public/shots/*.png
 # Upwork cover artifacts (not part of the site)
 _cover.html
 upwork-thumbnail.*
+upwork-screenshots/
