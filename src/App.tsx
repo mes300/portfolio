@@ -4,7 +4,6 @@ import { site } from './data/site'
 import { TopBar } from './components/TopBar'
 import { Hero } from './components/Hero'
 import { Work } from './components/Work'
-import { Tools } from './components/Tools'
 import { Contact } from './components/Contact'
 import { ProjectDetail } from './components/ProjectDetail'
 
@@ -17,7 +16,6 @@ function App() {
       <main>
         <Hero />
         <Work onOpen={setActive} />
-        <Tools />
         <Contact />
       </main>
 
@@ -26,7 +24,7 @@ function App() {
           {site.brand}
         </span>
         <span className="font-mono text-xs text-faint">
-          © {new Date().getFullYear()} · Designed &amp; built in-house
+          © {new Date().getFullYear()} · Designed &amp; built by me
         </span>
       </footer>
 

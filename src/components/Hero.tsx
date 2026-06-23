@@ -18,7 +18,7 @@ export function Hero() {
       </motion.p>
 
       <h1 className="mt-6 max-w-[18ch] font-display text-[clamp(2.6rem,9vw,6rem)] font-medium leading-[0.96] tracking-[-0.02em] text-balance">
-        {['Websites local', 'businesses are', <em key="i" className="italic font-normal">proud to share.</em>].map(
+        {['Websites for', 'local', <em key="i" className="italic font-normal">businesses.</em>].map(
           (line, i) => (
             <motion.span
               key={i}
@@ -39,8 +39,8 @@ export function Hero() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7, ease, delay: 0.36 }}
       >
-        I design and build fast, distinctive sites for salons, studios, trades and eateries —
-        then hand over something that actually brings in customers.
+        Real, working sites I've designed and built for local businesses — salons, studios,
+        trades and eateries. Every one is live: click any project and see it for yourself.
       </motion.p>
 
       <motion.div

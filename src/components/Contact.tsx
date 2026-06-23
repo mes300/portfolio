@@ -27,14 +27,6 @@ export function Contact() {
             {site.email}
             <span aria-hidden>↗</span>
           </a>
-          <a
-            href={site.homepage}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full border border-line-strong px-6 py-3 text-sm font-medium text-paper transition-colors duration-300 hover:bg-surface"
-          >
-            Visit {site.brand}
-          </a>
         </div>
       </motion.div>
     </section>
