@@ -106,41 +106,5 @@
       "Refined brand with strong photography"
     ],
     "tech": ["React", "Vite", "Tailwind"]
-  },
-  {
-    "slug": "satori-wellness",
-    "name": "Satori Wellness",
-    "category": "Head Spa & Wellness",
-    "location": "Melbourne, AU",
-    "url": null,
-    "year": "2025",
-    "accent": "#3f7d74",
-    "tagline": "Find your calm.",
-    "brief": "A head-spa and wellness offering — deep scalp detox, lymphatic techniques, luxury aromatherapy. The site needed to feel serene and restorative while still driving bookings.",
-    "built": [
-      "Tranquil, spa-grade visual language",
-      "Treatment menu — scalp detox, lymphatic, aromatherapy",
-      "Calm motion and pacing that mirrors the experience",
-      "Clear booking journey"
-    ],
-    "tech": ["React", "Vite", "Tailwind"]
-  },
-  {
-    "slug": "lumen-ai",
-    "name": "Lumen AI",
-    "category": "Agency — my own brand",
-    "location": "Australia",
-    "year": "2025",
-    "url": null,
-    "accent": "#4f7cff",
-    "tagline": "The studio behind these builds.",
-    "brief": "My own agency site — AI automations and websites for local businesses. The flagship that has to set the bar for everything else in this portfolio.",
-    "built": [
-      "Animated marketing site with a clear service offer",
-      "GSAP-driven motion and a distinctive brand",
-      "Built to convert local-business enquiries",
-      "The home base every project here links back to"
-    ],
-    "tech": ["React", "Vite", "Tailwind", "GSAP"]
   }
 ]
