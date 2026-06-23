@@ -26,3 +26,7 @@ public/shots/*.png
 *.njsproj
 *.sln
 *.sw?
+
+# Upwork cover artifacts (not part of the site)
+_cover.html
+upwork-thumbnail.*
